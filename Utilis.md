@@ -37,4 +37,4 @@ Checks if the complex quantity q is present in d. If states=n, checks if present
 
 ### setupLogger(to_console=True, to_log=False, logname="CCDatabase.log", printlevel=10)
 Sets up the logger avoiding multiple handlers. Never add handlers directly!
-to_console and to_log determine writing to screen and to file, logname the log's filename , printlevel can be 10,20,30,40,50 (acessible also via logging.DEBUG, logging.INFO, logging.WARNING, logging.ERROR, logging.CRITICAL
+to_console and to_log determine writing to screen and to file, logname the log's filename , printlevel can be 10,20,30,40,50 (acessible also via logging.DEBUG, logging.INFO, logging.WARNING, logging.ERROR, logging.CRITICAL)
